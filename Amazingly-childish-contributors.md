@@ -1,1 +1,0 @@
-After reading this https://github.com/babel/babel/pull/3641 I uninstalled Babel and will try to get the word out here in Silicon Valley.  Amazingly childish.  A user did find the photo on his computer!  
