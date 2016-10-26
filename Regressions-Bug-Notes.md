@@ -1,11 +1,11 @@
-[v6.16.2])https://github.com/babel/babel/releases/tag/v6.16.2)
+[v6.16.2](https://github.com/babel/babel/releases/tag/v6.16.2)
  - [#4603](https://github.com/babel/babel/pull/4603) Make `babel-helper-remap-async-to-generator` backwards compatible with babel 6.15 and lower
 
 Did not catch this in reviewing the bigger PR [#3473](https://github.com/babel/babel/pull/3473).
 
 LESSON: Don't change public export signature (or make it backwards compatible) since many people are pinning to a specific version of another package and only updating one of them at a time.
 
-[v6.16.1])https://github.com/babel/babel/releases/tag/v6.16.1)
+[v6.16.1](https://github.com/babel/babel/releases/tag/v6.16.1)
  - [#4591](https://github.com/babel/babel/pull/4591) `babel-runtime` was removed from `babel-plugin-transform-regenerator`
 
 I was removing a bunch of unused packages. I accidentally remove babel-runtime at the time since I forgot it's not specifically required (of course we use "transform-runtime" in our own babel config so it would compile to use babel-runtime and it would end up as the module not being able to be found since it wasn't in the dependencies. The reason it wasn't caught (even on npm 2) is because babel-runtime is also a top level dependency in the top package.json.
