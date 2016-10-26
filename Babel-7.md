@@ -2,4 +2,4 @@
 - [ ] Deprecate/remove [babel-plugin-transform-class-constructor-call](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-class-constructor-call) and [babel-plugin-syntax-class-constructor-call](https://github.com/babel/babel/tree/master/packages/babel-plugin-syntax-class-constructor-call).
   - Proposal dropped in [2016-01-28 tc39 meeting](https://github.com/rwaldron/tc39-notes/blob/master/es7/2016-01/2016-01-28.md#progress-review-callable-class-constructors-allen)
 - [ ] Flow AST changes
-- [ ] Drop node < 4, 6?
+- [ ] Drop node < 4
