@@ -6,7 +6,7 @@ REPL: https://babeljs.io/repl
 
 Slack signup: https://slack.babeljs.io/
 
-Slack: babeljs.slack.com
+Slack: https://babeljs.slack.com
 
 Meeting Notes: https://github.com/babel/notes
 
