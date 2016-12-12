@@ -6,4 +6,8 @@ https://github.com/babel/babel/milestone/9
 - [ ] Flow AST changes
  - https://github.com/babel/babel/issues/4722
 - [ ] Drop node < 4
+  - transform-unicode-property-regex https://github.com/babel/babel/pull/3683
+  - https://github.com/babel/babylon/pull/243
+  - parity with Babili (started with dropping node < 4)
+  - String.fromCodePoint  https://github.com/babel/babylon/pull/243
 - [ ] Make https://github.com/babel/babel/pull/3547 default
