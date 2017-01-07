@@ -15,3 +15,4 @@ https://github.com/babel/babel/milestone/9
   - possibly remove babel-runtime for Map/Set/Symbol usage?
 - [ ] generator
   - Make https://github.com/babel/babel/pull/3547 default
+- remove add-module-exports plugin (was added when using Babel 6 on Babel)
