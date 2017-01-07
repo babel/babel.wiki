@@ -8,7 +8,6 @@ https://github.com/babel/babel/milestone/9
 - [ ] Drop node < 4
   - transform-unicode-property-regex https://github.com/babel/babel/pull/3683
   - https://github.com/babel/babylon/pull/243
-  - parity with Babili (started with dropping node < 4)
   - String.fromCodePoint  https://github.com/babel/babylon/pull/243
   - babylon: fix hacks for rollup which is node < 4 https://github.com/babel/babylon/pull/190/files
   - remove stage-4 features from stage-4 https://github.com/babel/babel/pull/3554
