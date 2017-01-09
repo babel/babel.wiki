@@ -15,3 +15,4 @@ https://github.com/babel/babel/milestone/9
 - [ ] generator
   - Make https://github.com/babel/babel/pull/3547 default
 - remove add-module-exports plugin (was added when using Babel 6 on Babel)
+- [ ] polyfill - remove old stuff https://github.com/babel/babel/blob/master/packages/babel-polyfill/src/index.js
