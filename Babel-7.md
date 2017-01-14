@@ -3,16 +3,10 @@ Follow:
 - https://github.com/orgs/babel/projects/2
 - https://github.com/babel/babel/milestone/9
 
-We will turn everything below into issues
+We will turn everything below into issues.
 
 ## Breaking changes
-- [ ] Remove the dropped proposal: class-constructor-call: https://github.com/babel/babel/issues/5112
-- [ ] Flow AST changes
- - https://github.com/babel/babel/issues/4722
 - [ ] Drop node < 4
-  - transform-unicode-property-regex https://github.com/babel/babel/pull/3683
-  - https://github.com/babel/babylon/pull/243
-  - String.fromCodePoint  https://github.com/babel/babylon/pull/243
   - babylon: fix hacks for rollup which is node < 4 https://github.com/babel/babylon/pull/190/files
   - remove stage-4 features from stage-4 https://github.com/babel/babel/pull/3554
   - possibly remove `babel-runtime` for Map/Set/Symbol usage?
