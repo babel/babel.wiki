@@ -7,7 +7,5 @@ We will turn everything below into issues.
 ## Breaking changes
 - [ ] Drop node < 4
   - babylon: fix hacks for rollup which is node < 4 https://github.com/babel/babylon/pull/190/files
-- [ ] generator
-  - Make https://github.com/babel/babel/pull/3547 default
 - remove add-module-exports plugin (was added when using Babel 6 on Babel)
 - [ ] polyfill - remove old stuff https://github.com/babel/babel/blob/master/packages/babel-polyfill/src/index.js
