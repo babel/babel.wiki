@@ -6,8 +6,7 @@ Follow:
 We will turn everything below into issues
 
 ## Breaking changes
-- [ ] Deprecate/remove [babel-plugin-transform-class-constructor-call](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-class-constructor-call) and [babel-plugin-syntax-class-constructor-call](https://github.com/babel/babel/tree/master/packages/babel-plugin-syntax-class-constructor-call).
-  - Proposal dropped in [2016-01-28 tc39 meeting](https://github.com/rwaldron/tc39-notes/blob/master/es7/2016-01/2016-01-28.md#progress-review-callable-class-constructors-allen)
+- [ ] Remove the dropped proposal: class-constructor-call: https://github.com/babel/babel/issues/5112
 - [ ] Flow AST changes
  - https://github.com/babel/babel/issues/4722
 - [ ] Drop node < 4
