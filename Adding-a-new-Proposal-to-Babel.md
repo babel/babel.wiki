@@ -1,0 +1,12 @@
+// move to a document in the repo
+
+- [ ] Add a syntax Package:
+  - [ ] name: `babel-plugin-syntax-name`, readme
+- [ ] Add a transform package:
+  - [ ] name: `babel-plugin-transform-name`, readme
+- [ ] Add to babel-types
+  - [ ] add to the spec: https://github.com/babel/babylon/blob/master/ast/spec.md
+  - [ ] create/modify AST Nodes in https://github.com/babel/babel/blob/master/packages/babel-types/src/definitions (probably experimental)
+  - [ ] add a test for those
+- [ ] Add to babel-generator
+  - [ ] In the folder https://github.com/babel/babel/tree/master/packages/babel-generator/src/generators
