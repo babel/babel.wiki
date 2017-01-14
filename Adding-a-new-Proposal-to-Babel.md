@@ -10,3 +10,6 @@
   - [ ] add a test for those
 - [ ] Add to babel-generator
   - [ ] In the folder https://github.com/babel/babel/tree/master/packages/babel-generator/src/generators
+- [ ] Add a page to the babeljs.io docs
+  - [ ] add to the list http://babeljs.io/docs/plugins/#transform-plugins-experimental
+  - [ ] make a new page
