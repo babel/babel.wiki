@@ -1,6 +1,7 @@
 Follow:
-https://github.com/orgs/babel/projects/2
-https://github.com/babel/babel/milestone/9
+
+- https://github.com/orgs/babel/projects/2
+- https://github.com/babel/babel/milestone/9
 
 We will turn everything below into issues
 
