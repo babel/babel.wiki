@@ -7,6 +7,7 @@ We will turn everything below into issues (if there isn't anything below this it
 ## Breaking changes
 - [ ] Drop node < 4
   - babylon: fix hacks for rollup which is node < 4 https://github.com/babel/babylon/pull/190/files
+- use yarn in the repo
 - legacy decorators -> decorators
 - check old babel options?
   - passPerPreset?
