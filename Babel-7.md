@@ -12,6 +12,8 @@ Possible changes that aren't already issues in the above milestone.
   - move register cache file location to `./node_modules/.cache/babel-register`?
 - using npm scoped pkgs?? `@babel/core` etc vs `babel-core`
 - switch to the same testing framework after (babylon, babel, babel-eslint, etc)
+- use lerna's independent mode, drop explicitUpdatesOnly flag
+
 
 ## Ideas
 - auto pr a repo to update it to 7.0 and then show the diff in the output build? (should be the same)
