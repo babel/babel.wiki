@@ -10,7 +10,10 @@ Possible changes that aren't already issues in the above milestone.
   - passPerPreset?
 - fix babel-register cache key issues?
   - move register cache file location to `./node_modules/.cache/babel-register`?
+- using npm scoped pkgs?? `@babel/core` etc vs `babel-core`
 
+## Ideas
+- auto pr a repo to update it to 7.0 and then show the diff in the output build? (should be the same)
 
 ## Branching/Versioning
 - create 7.0 branch and change PRs to base off of that
