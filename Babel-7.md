@@ -11,6 +11,7 @@ Possible changes that aren't already issues in the above milestone.
 - fix babel-register cache key issues?
   - move register cache file location to `./node_modules/.cache/babel-register`?
 - using npm scoped pkgs?? `@babel/core` etc vs `babel-core`
+- switch to the same testing framework after
 
 ## Ideas
 - auto pr a repo to update it to 7.0 and then show the diff in the output build? (should be the same)
