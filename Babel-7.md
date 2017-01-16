@@ -1,14 +1,16 @@
 ## https://github.com/babel/babel/milestone/9
 
-We will turn everything below into issues (if there isn't anything below this it's because I made issues for them already).
+Possible changes that aren't already issues in the above milestone.
 
-## Breaking changes
-- [ ] Drop node < 4
-  - babylon: fix hacks for rollup which is node < 4 https://github.com/babel/babylon/pull/190/files
+## Changes
+- babylon: fix hacks for rollup which is node < 4 https://github.com/babel/babylon/pull/190/files
 - use yarn in the repo
 - legacy decorators -> decorators
 - check old babel options?
   - passPerPreset?
+- fix babel-register cache key issues?
+  - move register cache file location to `./node_modules/.cache/babel-register`?
+
 
 ## Branching/Versioning
 - create 7.0 branch and change PRs to base off of that
