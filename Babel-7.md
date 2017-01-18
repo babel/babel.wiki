@@ -10,11 +10,15 @@ Possible changes that aren't already issues in the above milestone.
   - passPerPreset?
 - fix babel-register cache key issues?
   - move register cache file location to `./node_modules/.cache/babel-register`?
-- using npm scoped pkgs?? `@babel/core` etc vs `babel-core`
 - switch to the same testing framework after (babylon, babel, babel-eslint, etc)
 - use lerna's independent mode, drop explicitUpdatesOnly flag
 - what to do about babel 5 options?
 - use preset-env + node 4 to compile?
+
+## ?
+
+- using npm scoped pkgs?? `@babel/core` etc vs `babel-core`
+- move out flow from react-preset?
 
 ## Ideas
 - auto pr a repo to update it to 7.0 and then show the diff in the output build? (should be the same)
