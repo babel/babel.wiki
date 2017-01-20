@@ -4,7 +4,6 @@ Possible changes that aren't already issues in the above milestone.
 
 ## Changes
 - babylon: fix hacks for rollup which is node < 4 https://github.com/babel/babylon/pull/190/files
-- use yarn in the repo
 - legacy decorators -> decorators
 - check old babel options?
   - passPerPreset?
