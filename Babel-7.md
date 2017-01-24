@@ -7,8 +7,6 @@ Possible changes that aren't already issues in the above milestone.
 - legacy decorators -> decorators
 - check old babel options?
   - passPerPreset?
-- fix babel-register cache key issues?
-  - move register cache file location to `./node_modules/.cache/babel-register`?
 - use lerna's independent mode, drop explicitUpdatesOnly flag
 - what to do about babel 5 options?
 - use preset-env + node 4 to compile?
