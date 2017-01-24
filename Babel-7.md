@@ -9,7 +9,6 @@ Possible changes that aren't already issues in the above milestone.
   - passPerPreset?
 - fix babel-register cache key issues?
   - move register cache file location to `./node_modules/.cache/babel-register`?
-- switch to the same testing framework after (babylon, babel, babel-eslint, etc)
 - use lerna's independent mode, drop explicitUpdatesOnly flag
 - what to do about babel 5 options?
 - use preset-env + node 4 to compile?
