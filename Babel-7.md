@@ -5,7 +5,6 @@ Possible changes that aren't already issues in the above milestone.
 ## Changes
 - check old babel options?
   - passPerPreset?
-- use lerna's independent mode, drop explicitUpdatesOnly flag
 - fix babel-register cache key issues
 - what to do about babel 5 options?
 - use preset-env + node 4 to compile?
