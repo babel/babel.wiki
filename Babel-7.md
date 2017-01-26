@@ -3,7 +3,6 @@
 Possible changes that aren't already issues in the above milestone.
 
 ## Changes
-- legacy decorators -> decorators
 - check old babel options?
   - passPerPreset?
 - use lerna's independent mode, drop explicitUpdatesOnly flag
