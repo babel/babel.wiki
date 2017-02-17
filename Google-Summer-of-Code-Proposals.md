@@ -74,3 +74,22 @@ Ideas:
 - Henry Zhu [@hzoo](https://github.com/hzoo)
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
+
+### Make ASTExplorer Standalone
+
+[ASTExplorer](http://astexplorer.net/) is a useful tool to understand an AST structure as well as create a Babel plugin. By doing this we can embed it into the Babel website, and maybe even replace the current REPL.
+
+> Relevant Issue: https://github.com/fkling/astexplorer/issues/70
+
+
+#### Required/Recommended skills
+
+- Pretty good understanding of JavaScript
+- Interest/knowledge of HTML/CSS/design since this is affecting our website: https://github.com/babel/babel.github.io/blob/master/repl.html
+- Experience with React/Redux (since ASTExplorer is written with this)
+
+#### Mentors
+
+- Henry Zhu [@hzoo](https://github.com/hzoo)
+- Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
+- Andrew Levine [@drewml](https://github.com/drewml)
