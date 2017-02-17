@@ -2,7 +2,7 @@
 
 > From https://babeljs.io/blog/2016/12/07/the-state-of-babel
 
-- Create Babel parser/transform plugins [for proposals in TC39](https://github.com/tc39/proposals) 
+- [Create Babel parser/transform plugins for proposals in TC39](#create-babel-parsertransform-plugins-for-proposals-in-tc39)
 - REPL Examples
 - Make ASTExplorer Standalone
 - Rewrite Lebab as a Babel preset
