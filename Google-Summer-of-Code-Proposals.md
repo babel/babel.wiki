@@ -28,7 +28,7 @@ If it's an existing plugin, we would just need to update the relevant packages a
 
 #### Proposals that need to be updated
 
-> If you want to see what a transform looks like check in [packages/](https://github.com/babel/babel/tree/master/packages) for a folder that is `babel-plugin-transform-x`
+> For an example of what a transform looks like, check out any folder named `babel-plugin-transform-x` inside the  [packages/](https://github.com/babel/babel/tree/master/packages) folder.
 > Example with arrow functions: https://github.com/babel/babel/blob/master/packages/babel-plugin-transform-es2015-arrow-functions/src/index.js
 
 - [transform-decorators](http://babeljs.io/docs/plugins/transform-decorators): This is currently at Stage 1 but the proposal is at Stage 2.
@@ -51,9 +51,9 @@ If it's an existing plugin, we would just need to update the relevant packages a
 #### Required/Recommended skills
 
 - Written a Babel plugin before: maybe on http://astexplorer.net/.
-- Pretty good understanding of JavaScript to implement all of this given this is a Node project and a tool to transform JavaScript.
-- Would be nice: Able to read [the spec](https://tc39.github.io/ecma262/) - you will get help from the proposal authors and us on this.
-- You will definetely get help on how the codebase is structured, the APIs you can use, how to write tests, how to setup the environment, etc
+- Have a good understanding of JavaScript to implement all of this given this is a Node project and a tool to transform JavaScript.
+- Would be nice: Have read [the spec](https://tc39.github.io/ecma262/) - you will also get help from the proposal authors and the Babel team with this.
+- Familiarity with Babel code base, but you will definitely get help on how the codebase is structured, the APIs you can use, how to write tests, how to setup the environment, etc.
 
 #### Mentors
 
@@ -83,6 +83,7 @@ Ideas:
 - Henry Zhu [@hzoo](https://github.com/hzoo)
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
+- Brian Ng [@existentialism](https://github.com/existentialism)
 
 ### Make ASTExplorer Standalone
 
@@ -101,6 +102,7 @@ Ideas:
 - Henry Zhu [@hzoo](https://github.com/hzoo)
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
+- Brian Ng [@existentialism](https://github.com/existentialism)
 
 ### Rewrite Lebab as a Babel preset
 
