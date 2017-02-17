@@ -173,11 +173,11 @@ Project Location: https://github.com/babel/babili
 
 Issue/Discussion: https://github.com/babel/babili/issues/428
 
-[babel-preset-env](https://github.com/babel/babel-preset-env) can automatically determine the Babel plugins and polyfills you need based on your supported environments. It uses [compat-table](https://github.com/kangax/compat-table)'s data to determine the browser support and periodically generates the plugins mapping between browsers and plugins. You can read more about it [here](https://github.com/babel/babel-preset-env#how-it-works).
+[babel-preset-env](https://github.com/babel/babel-preset-env) can automatically determine the Babel plugins and polyfills you need based on your supported environments. It uses [compat-table](https://github.com/kangax/compat-table)'s data to determine the browser support and periodically generates the mapping between browsers and plugins. You can read more about it [here](https://github.com/babel/babel-preset-env#how-it-works).
 
-Currently, for example, Babili assumes the target to be ES5 whenever it is required to create new functions or variables. And it creates plain functions(`function(){}`) where it could have created an ES2015 arrow function(`()=>{}`). This is safe to do ONLY when the user explicitly passes an option from which we can infer that we can use arrow functions.
+Currently in Babili, for example, we assume the target to be ES5 whenever we create new functions or variables. And this creates plain functions(`function(){}`) where we could have created an ES2015 arrow function(`()=>{}`) which is shorter. This is safe to do ONLY when the user explicitly passes an option from which we are able to infer that we can use arrow functions.
 
-Extrapolating this, we need to detect every feature that is present in newer JavaScript - ES2015+, before we make an optimization that creates this code. So, the idea here is to use `babel-preset-env`'s data to construct an option([same as babel-preset-env's options](https://github.com/babel/babel-preset-env#options)) for the babili preset and use this data to determine whether a particular feature can be used in one of babili's plugins.
+Extrapolating this, we need to detect every feature in ES2015 and above before we make an optimization that creates this code. So, the idea here is to use `babel-preset-env`'s data to construct an option([same as babel-preset-env's options](https://github.com/babel/babel-preset-env#options)) for the babili preset and use this data to determine whether a particular feature can be used in one of babili's plugins.
 
 ##### Required/Recommended skill set
 
