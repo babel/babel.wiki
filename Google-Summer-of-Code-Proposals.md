@@ -1,5 +1,7 @@
 ## Topics
 
+> From https://babeljs.io/blog/2016/12/07/the-state-of-babel
+
 - Create Babel parser/transform plugins [for proposals in TC39](https://github.com/tc39/proposals) 
 - REPL Examples
 - Make ASTExplorer Standalone
