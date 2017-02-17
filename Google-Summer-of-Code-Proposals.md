@@ -1,3 +1,10 @@
+## Topics
+
+- Create Babel parser/transform plugins [for proposals in TC39](https://github.com/tc39/proposals) 
+- REPL Examples
+- Make ASTExplorer Standalone
+- Rewrite Lebab as a Babel preset
+
 ### Create Babel parser/transform plugins [for proposals in TC39](https://github.com/tc39/proposals) 
 
 #### Background
@@ -52,7 +59,7 @@ If it's an existing plugin, we would just need to update the relevant packages a
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
 
-## REPL Examples
+### REPL Examples
 
 > Relevant issue: https://github.com/babel/babel.github.io/issues/59
 
