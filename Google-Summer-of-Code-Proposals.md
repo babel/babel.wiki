@@ -1,0 +1,49 @@
+### Create Babel parser/transform plugins [for proposals in TC39](https://github.com/tc39/proposals) 
+
+#### Background
+
+[TC39](https://github.com/tc39) stands for Ecma International, Technical Committee 39: it's the committee that makes JavaScript.
+
+Babel uses [TC39's concept of stages](http://babeljs.io/docs/plugins/#stage-x-experimental-presets-) to categorize its experimental plugins. Users should be able to easily use features before they are all implemented in browsers in [stage 4 of the TC39 process](https://tc39.github.io/process-document/).
+
+Babel is fundamental in the process given its place in the ecosystem: it is significantly easier for a developer to update a `.babelrc` file than a browser flag and much faster to write a Babel plugin than to implement the feature natively in the browser. This is the core of Babel.
+
+But the proposals process involves significant iteration: proposals can change in syntax or even get dropped. Because TC39 meets every 2 months, plugins should be updated as least as often as each change in stage so that users can be in sync.
+
+> Early feedback to the proposal champion and committee is extremely valuable although it is recommended to use Stage 0/1/2 features with caution.
+> Although companies like Facebook take advantage of these kinds of features, they have created codemods to allow easy change.
+
+There a a few parts to creating a transform for Babel which are described in the [wiki post](https://github.com/babel/babel/wiki/Adding-a-new-Proposal-to-Babel) if it's a new plugin.
+
+If it's an existing plugin, we would just need to update the relevant packages according to the new spec.
+
+#### Proposals that need to be updated
+
+- [transform-decorators](http://babeljs.io/docs/plugins/transform-decorators): This is currently at Stage 1 but the proposal is at Stage 2.
+    - https://github.com/babel/babel/issues/2645 
+- [transform-async-generator-functions](http://babeljs.io/docs/plugins/transform-async-generator-functions/) needs to be updated to Stage 3 spec from Stage 2.
+- [transform-object-rest-spread](http://babeljs.io/docs/plugins/transform-object-rest-spread): 2 reported spec bugs + a few other bugs.
+    - https://github.com/babel/babel/issues/4371
+    - https://github.com/babel/babel/issues/4464 (PR opened: https://github.com/babel/babel/pull/3675)
+    - https://github.com/babel/babel/issues/4647
+    - https://github.com/babel/babel/issues/4867
+
+#### Proposals that are not implemented
+
+> Some of these might be implemented or in progress before then
+
+- [] new.target: https://github.com/babel/babel/issues/1088
+- [Private Fields](https://github.com/babel/babel/issues/4408)
+- [Null Propagation Operator](https://github.com/babel/babylon/issues/328)
+
+#### Required/Recommended skills
+
+- Written a Babel plugin before: maybe on http://astexplorer.net/.
+- Pretty good understanding of JavaScript to implement all of this given this is a Node project and a tool to transform JavaScript.
+- Would be nice: Able to read [the spec](https://tc39.github.io/ecma262/) - you will get help from the proposal authors and us on this.
+
+#### Mentors
+
+- Henry Zhu [@hzoo](https://github.com/hzoo)
+- Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
+- Andrew Levine [@drewml](https://github.com/drewml)
