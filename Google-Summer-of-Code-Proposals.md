@@ -61,6 +61,7 @@ If it's an existing plugin, we would just need to update the relevant packages a
 - Henry Zhu [@hzoo](https://github.com/hzoo)
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
+- Sven SAULEAU [@xtuc](https://github.com/xtuc)
 
 ### REPL Examples
 
@@ -85,6 +86,7 @@ Ideas:
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
 - Brian Ng [@existentialism](https://github.com/existentialism)
+- Sven SAULEAU [@xtuc](https://github.com/xtuc)
 
 ### Make ASTExplorer Standalone
 
@@ -104,6 +106,7 @@ Ideas:
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
 - Brian Ng [@existentialism](https://github.com/existentialism)
+- Sven SAULEAU [@xtuc](https://github.com/xtuc)
 
 ### Rewrite Lebab as a Babel preset
 
