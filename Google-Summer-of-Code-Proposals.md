@@ -81,12 +81,69 @@ Ideas:
 
 > Relevant Issue: https://github.com/fkling/astexplorer/issues/70
 
-
 #### Required/Recommended skills
 
 - Pretty good understanding of JavaScript
 - Interest/knowledge of HTML/CSS/design since this is affecting our website: https://github.com/babel/babel.github.io/blob/master/repl.html
 - Experience with React/Redux (since ASTExplorer is written with this)
+
+#### Mentors
+
+- Henry Zhu [@hzoo](https://github.com/hzoo)
+- Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
+- Andrew Levine [@drewml](https://github.com/drewml)
+
+### Rewrite Lebab as a Babel preset
+
+> Relevant issue: https://github.com/lebab/lebab/issues/138
+
+[Lebab](https://lebab.io/) is Babel backwards. It does the opposite of Babel: convert your ES5 source code into ES6. In this sense, it's a codemod so that you don't have to manually convert your own older legacy ES5 code into ES6 and above.
+
+Because Babel supports this sort of transformation with the help of a tool called [Recast](https://github.com/benjamn/recast), Lebab could technically be a Babel preset.
+
+### Background
+
+A `codemod` is a tool-assisted code modification; a fancy find-and-replace.
+
+If you wanted to change `merge({})` to `Object.assign({})` (and maybe later [object rest](https://github.com/sebmarkbage/ecmascript-rest-spread)) you might do a regex replace. But you don't want to replace the other parts of the code that also might be called `merge` such as imports/exports, strings, comments, and local variables. To do it safely you'll want something more powerful that only changes the specific code you need.
+
+Although Babel already handles transforming code into other code, it doesn't really care about the styling of the input code as a compiler. After using Babel with its default options to do a codemod, `git diff` looks really messy.
+
+Enter [Recast](https://github.com/benjamn/recast): a tool that preserves the formatting of unmodified code while also pretty-printing any new AST nodes.
+
+![recast](https://cloud.githubusercontent.com/assets/588473/16584612/04a82078-428b-11e6-9f79-a665eef848ea.gif)
+
+> In the screenshot above, the top-left pane is the input code and the bottom-right pane is the output code after the babel plugin is run. In this case it's preserving the whitespace of the input code when possible.
+
+By passing in [Recast](https://github.com/benjamn/recast) in the options, Babel can power the future of codemods.
+
+`.babelrc`
+
+```js
+{
+  "parserOpts": {
+    "parser": "recast"
+  },
+  "generatorOpts": {
+    "generator": "recast"
+  }
+}
+```
+
+Run the relevant Babel transform(s) on the source code and overwrite it:
+
+```sh
+babel src -d src
+```
+
+This feature was just made possible so we're looking forward to making it easier to use and seeing the transformations it can enable. Check out the [6.16.0 blog post](https://babeljs.io/blog/2016/09/28/6.16.0#new-feature) for more info!
+
+Other relevant projects: [JSCodeshift](https://github.com/facebook/jscodeshift), [js-codemod](https://github.com/cpojer/js-codemod)
+
+#### Required/Recommended skills
+
+- Pretty good understanding of JavaScript
+- Understanding of Babel plugins/API
 
 #### Mentors
 
