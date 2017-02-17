@@ -161,3 +161,37 @@ Other relevant projects: [JSCodeshift](https://github.com/facebook/jscodeshift),
 - Henry Zhu [@hzoo](https://github.com/hzoo)
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
+
+### Babel-Minify
+
+Babili aka Babel-Minify is a JavaScript source code minifier that aims to minify JavaScript features as and when they land in the language. 
+
+Project Location: https://github.com/babel/babili
+
+#### 1. Integration with babel-preset-env
+
+Issue/Discussion: https://github.com/babel/babili/issues/428
+
+[babel-preset-env](https://github.com/babel/babel-preset-env) can automatically determine the Babel plugins and polyfills you need based on your supported environments. It uses [compat-table](https://github.com/kangax/compat-table)'s data to determine the browser support and periodically generates the plugins mapping between browsers and plugins. You can read more about it [here](https://github.com/babel/babel-preset-env#how-it-works).
+
+Currently, for example, Babili assumes the target to be ES5 whenever it is required to create new functions or variables. And it creates plain functions(`function(){}`) where it could have created an ES2015 arrow function(`()=>{}`). This is safe to do ONLY when the user explicitly passes an option from which we can infer that we can use arrow functions.
+
+Extrapolating this, we need to detect every feature that is present in newer JavaScript - ES2015+, before we make that optimization. So, the idea here is to use `babel-preset-env`'s data to construct an option([same as babel-preset-env's options](https://github.com/babel/babel-preset-env#options)) for the babili preset and use this data to determine whether a particular feature can be used in one of babili's plugins.
+
+##### Required/Recommended skill set
+
+- Good understanding of JavaScript
+
+#### 2. Babili Cli
+
+Issue/Discussion: https://github.com/babel/babili/issues/429
+
+##### Required/Recommended skill set
+
+- Good understanding of JavaScript
+- Knowledge about NodeJS APIs
+
+#### Mentors
+
+- Boopathi Rajaa [@boopathi](https://github.com/boopathi)
+- Henry Zhu [@hzoo](https://github.com/hzoo)
