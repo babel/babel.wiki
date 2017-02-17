@@ -51,3 +51,26 @@ If it's an existing plugin, we would just need to update the relevant packages a
 - Henry Zhu [@hzoo](https://github.com/hzoo)
 - Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
 - Andrew Levine [@drewml](https://github.com/drewml)
+
+## REPL Examples
+
+> Relevant issue: https://github.com/babel/babel.github.io/issues/59
+
+The Babel website has a REPL where you can try Babel in the browser. It would be great if we could add a dropdown for examples of code that Babel can transform. It's easy to just have a few hardcoded examples but it would be a good opportunity to teach people JavaScript and best practices through this tool.
+
+Ideas:
+
+- Take examples from http://babeljs.io/learn-es2015/
+- Take examples from real world code
+- Figure out how to get examples from our unit tests!
+
+#### Required/Recommended skills
+
+- Pretty good understanding of JavaScript
+- Interest/knowledge of HTML/CSS/design since this is affecting our website: https://github.com/babel/babel.github.io/blob/master/repl.html
+
+#### Mentors
+
+- Henry Zhu [@hzoo](https://github.com/hzoo)
+- Logan Smyth [@loganfsmyth](https://github.com/loganfsmyth)
+- Andrew Levine [@drewml](https://github.com/drewml)
