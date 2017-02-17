@@ -19,6 +19,8 @@ If it's an existing plugin, we would just need to update the relevant packages a
 
 #### Proposals that need to be updated
 
+> If you want to see what a transform looks like check in [packages/](https://github.com/babel/babel/tree/master/packages) for a folder that is `babel-plugin-transform-x`
+
 - [transform-decorators](http://babeljs.io/docs/plugins/transform-decorators): This is currently at Stage 1 but the proposal is at Stage 2.
     - https://github.com/babel/babel/issues/2645 
 - [transform-async-generator-functions](http://babeljs.io/docs/plugins/transform-async-generator-functions/) needs to be updated to Stage 3 spec from Stage 2.
