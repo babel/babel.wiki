@@ -90,6 +90,8 @@ Ideas:
 
 ### Make ASTExplorer Standalone
 
+> This one may be up in the air but there are many improvements to the tool in general that would help our project: https://github.com/fkling/astexplorer/issues/166, https://github.com/fkling/astexplorer/issues/165
+
 [ASTExplorer](http://astexplorer.net/) is a useful tool to understand an AST structure as well as create a Babel plugin. By doing this we can embed it into the Babel website, and maybe even replace the current REPL.
 
 > Relevant Issue: https://github.com/fkling/astexplorer/issues/70
