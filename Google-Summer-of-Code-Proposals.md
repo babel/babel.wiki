@@ -177,7 +177,7 @@ Issue/Discussion: https://github.com/babel/babili/issues/428
 
 Currently, for example, Babili assumes the target to be ES5 whenever it is required to create new functions or variables. And it creates plain functions(`function(){}`) where it could have created an ES2015 arrow function(`()=>{}`). This is safe to do ONLY when the user explicitly passes an option from which we can infer that we can use arrow functions.
 
-Extrapolating this, we need to detect every feature that is present in newer JavaScript - ES2015+, before we make that optimization. So, the idea here is to use `babel-preset-env`'s data to construct an option([same as babel-preset-env's options](https://github.com/babel/babel-preset-env#options)) for the babili preset and use this data to determine whether a particular feature can be used in one of babili's plugins.
+Extrapolating this, we need to detect every feature that is present in newer JavaScript - ES2015+, before we make an optimization that creates this code. So, the idea here is to use `babel-preset-env`'s data to construct an option([same as babel-preset-env's options](https://github.com/babel/babel-preset-env#options)) for the babili preset and use this data to determine whether a particular feature can be used in one of babili's plugins.
 
 ##### Required/Recommended skill set
 
