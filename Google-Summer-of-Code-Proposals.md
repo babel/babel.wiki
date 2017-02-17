@@ -5,7 +5,7 @@
 - [Create Babel parser/transform plugins for proposals in TC39](#create-babel-parsertransform-plugins-for-proposals-in-tc39)
 - [REPL Examples](#repl-examples)
 - [Make ASTExplorer Standalone](#make-astexplorer-standalone)
-- [Rewrite Lebab as a Babel preset](rewrite-lebab-as-a-babel-preset)
+- [Rewrite Lebab as a Babel preset](#rewrite-lebab-as-a-babel-preset)
 - [Babel Minify](#babel-minify)
 
 ### Create Babel parser/transform plugins [for proposals in TC39](https://github.com/tc39/proposals) 
