@@ -45,7 +45,7 @@ If it's an existing plugin, we would just need to update the relevant packages a
 
 > Some of these might be implemented or in progress before then
 
-- [] new.target: https://github.com/babel/babel/issues/1088
+- [new.target]: https://github.com/babel/babel/issues/1088
 - [Private Fields](https://github.com/babel/babel/issues/4408)
 - [Null Propagation Operator](https://github.com/babel/babylon/issues/328)
 
