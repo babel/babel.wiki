@@ -2,11 +2,16 @@
 
 > From https://babeljs.io/blog/2016/12/07/the-state-of-babel
 
+- [Make your town topic](#make-your-own-topic)
 - [Create Babel parser/transform plugins for proposals in TC39](#create-babel-parsertransform-plugins-for-proposals-in-tc39)
 - [REPL Examples](#repl-examples)
 - [Make ASTExplorer Standalone](#make-astexplorer-standalone)
 - [Rewrite Lebab as a Babel preset](#rewrite-lebab-as-a-babel-preset)
 - [Babel Minify](#babel-minify)
+
+### Make your own topic
+
+If you choose this, you'll need to have pretty extensive knowledge of Babel and it's usage. We expect a detailed plan of how this will be accomplished (milestones, times). You can ask us about it and we can give you feedback and help you tweak it if it seems to be of interest for the project.
 
 ### Create Babel parser/transform plugins [for proposals in TC39](https://github.com/tc39/proposals) 
 
