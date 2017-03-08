@@ -8,6 +8,11 @@
 
 We prefer everyone make pull requests for all changes.
 Until we figure out how to do the automatic skip for *.md files, you can use `[skip ci]` if you want.
+
+### Merging
+
+2 thumbs/approvals for most PRs means it's good to merge.
+If it's just a docs change you can ping someone for a look or just merge it.
   
 ## Releases
   
