@@ -5,11 +5,30 @@
 ## Issues
   
 ## Pull Requests
+
+We prefer everyone make pull requests for all changes.
+Until we figure out how to do the automatic skip for *.md files, you can use `[skip ci]` if you want.
   
 ## Releases
   
-We use [lerna](https://github.com/lerna/lerna) to do publishing.
+As a mono-repo, we use [lerna](https://github.com/lerna/lerna).
+
+At it's most basic level it does 2 things: link internal packages together and + help publish packages.
   
 ## Changelog
   
 We manage our changelog using [lerna-changelog](https://github.com/lerna/lerna-changelog).
+
+At it's core we label each PR with a label in [our config](https://github.com/babel/babel/blob/02473a72c160545ed225482515b569d26fc41ea5/lerna.json#L4-L15) and the changelog uses those to categorize.
+
+## Meta
+
+### Automation
+We're always interested in automation, so look out for ways where a bot could do something. Simply being aware of a manual/repetitive task that seems to always come up and calling that out helps too!
+
+- Example: using [mention-bot](https://github.com/facebook/mention-bot) to get reviewers.
+- Contribute ideas to https://github.com/babel/babel-bot
+
+### Analytics
+
+Downloads/stars don't matter, but the health of the project does.
