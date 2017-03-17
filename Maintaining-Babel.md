@@ -13,7 +13,9 @@ Until we figure out how to do the automatic skip for *.md files, you can use `[s
 
 2 thumbs/approvals for most PRs means it's good to merge.
 If it's just a docs change you can ping someone for a look or just merge it.
-  
+
+TODO: Merging strategy
+
 ## Releases
   
 As a mono-repo, we use [lerna](https://github.com/lerna/lerna).
