@@ -14,7 +14,12 @@ Until we figure out how to do the automatic skip for *.md files, you can use `[s
 2 thumbs/approvals for most PRs means it's good to merge.
 If it's just a docs change you can ping someone for a look or just merge it.
 
-TODO: Merging strategy
+#### Merging strategy
+
+We tend to use "squash merge" for any small changes (simple bug fix, docs change, etc)
+I would suggest a regular merge commit if it's a PR with multiple authors or the commits are separated out that we want to keep it that way.
+
+> For a documentation change (like a `.md` file), you can also add `[skip ci]` in the commit message before merging to prevent Travis from running for that PR.
 
 ## Releases
   
