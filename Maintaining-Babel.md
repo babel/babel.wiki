@@ -3,7 +3,17 @@
 > Documenting our current process of doing issues, PRs, releases, changelogs, development, etc.
   
 ## Issues
-  
+
+### [Labels](https://github.com/babel/babel/labels)
+
+- Use `beginner friendly` and `help wanted` labels for contributors!
+- `area:` labels signify the kind of concept a issue is related to
+- `pkg:` is used for specific packages
+- `tag:` is used to categorize the PR for the [changelog](#changelog)
+- Some labels are related to babel-bot:
+  - `Needs Info` causes the bot to post a comment
+  - `Has PR` when the bot detects a PR that references an issue
+
 ## Pull Requests
 
 We prefer everyone make pull requests for all changes.
