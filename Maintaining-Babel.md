@@ -18,6 +18,10 @@
 
 We prefer everyone make pull requests for all changes.
 
+## Reviewers/Assignees
+
+- TODO
+
 ### Reviewing
 
 - Checking style: We have a [.eslintrc](https://github.com/babel/babel/blob/7.0/.eslintrc) and an [ESLint Config](https://github.com/babel/eslint-config-babel). We'll use prettier for style fixes soon (also helps with parser issues since it uses Babylon as the parser). If a style change is necessary then you could bring up an issue in our config or prettier (or update those packages).
@@ -36,7 +40,6 @@ If it's just a docs change you can ping someone for a look or just merge it.
 
 We tend to use "squash merge" for any small changes (simple bug fix, docs change, etc)
 I would suggest a regular merge commit if it's a PR with multiple authors or the commits are separated out that we want to keep it that way.
-
 
 ## Releases
   
