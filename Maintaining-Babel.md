@@ -18,6 +18,10 @@
 
 We prefer everyone make pull requests for all changes.
 
+### Reviewing
+
+- Checking style: We have a [.eslintrc](https://github.com/babel/babel/blob/7.0/.eslintrc) and an [ESLint Config](https://github.com/babel/eslint-config-babel). We'll use prettier for style fixes soon (also helps with parser issues since it uses Babylon as the parser).
+
 ### Merging
 
 2 thumbs/approvals for most PRs means it's good to merge.
