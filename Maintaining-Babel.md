@@ -20,7 +20,9 @@ We prefer everyone make pull requests for all changes.
 
 ### Reviewing
 
-- Checking style: We have a [.eslintrc](https://github.com/babel/babel/blob/7.0/.eslintrc) and an [ESLint Config](https://github.com/babel/eslint-config-babel). We'll use prettier for style fixes soon (also helps with parser issues since it uses Babylon as the parser).
+- Checking style: We have a [.eslintrc](https://github.com/babel/babel/blob/7.0/.eslintrc) and an [ESLint Config](https://github.com/babel/eslint-config-babel). We'll use prettier for style fixes soon (also helps with parser issues since it uses Babylon as the parser). If a style change is necessary then you could bring up an issue in our config or prettier (or update those packages).
+- Tests: All regressions/bug fixes should have tests.
+- Docs: If a new option is added (or a breaking change), docs should be added to the README(s)
 
 ### Merging
 
