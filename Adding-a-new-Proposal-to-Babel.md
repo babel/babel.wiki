@@ -1,5 +1,8 @@
 // move to a document in the repo
 
+> Example that adds syntax, addition to preset https://github.com/babel/babel/pull/4699
+> Adding generator/types support: https://github.com/babel/babel/pull/4945/files
+
 - [ ] Add a syntax Package:
   - [ ] name: `babel-plugin-syntax-name`, readme
 - [ ] Add a transform package:
