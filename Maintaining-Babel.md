@@ -1,6 +1,10 @@
 # Maintaining
   
 > Documenting our current process of doing issues, PRs, releases, changelogs, development, etc.
+
+## Documentation
+
+> TODO: Thinking/Attitude about it, etc
   
 ## Issues
 
@@ -20,7 +24,7 @@ We prefer everyone make pull requests for all changes.
 
 ## Reviewers/Assignees
 
-- TODO
+- TODO: Pinging people, assigning members, adding members, etc.
 
 ### Reviewing
 
