@@ -8,7 +8,7 @@ Didn't update our own app for a while. When updating found a regression from htt
 
 > https://github.com/babel/babel/commit/1a974e58d0a79c93c10f468b4b30a30a44aa7332
 
-Publish happened without compiling (must of tried to rerun/skip steps in the build process). Can prevent this by adding a script to check the presence of `lib/` before publishing?
+Publish happened without compiling any packages (I must of tried to skip steps in the build process and it ended up deleting the `lib/` without rebuilding). Can prevent this by adding a script to check the presence of `lib/` before publishing?
 
 [v6.16.2](https://github.com/babel/babel/releases/tag/v6.16.2)
  - [#4603](https://github.com/babel/babel/pull/4603) Make `babel-helper-remap-async-to-generator` backwards compatible with babel 6.15 and lower
