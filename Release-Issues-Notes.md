@@ -3,13 +3,13 @@
 
 Did not catch this in reviewing the bigger PR [#3473](https://github.com/babel/babel/pull/3473).
 
-*LESSON*: Be cognizant of changing public export signature (or make it backwards compatible) since many people are pinning to a specific version of another package and only updating one of them at a time. This may be easier to not notice in a monorepo.
+**LESSON**: Be cognizant of changing public export signature (or make it backwards compatible) since many people are pinning to a specific version of another package and only updating one of them at a time. This may be easier to not notice in a monorepo.
 
 [v6.16.1](https://github.com/babel/babel/releases/tag/v6.16.1)
  - [#4591](https://github.com/babel/babel/pull/4591) `babel-runtime` was removed from `babel-plugin-transform-regenerator`
 
 I was removing a bunch of unused packages. I accidentally remove babel-runtime at the time since I forgot it's not specifically required (of course we use "transform-runtime" in our own babel config so it would compile to use babel-runtime and it would end up as the module not being able to be found since it wasn't in the dependencies. The reason it wasn't caught (even on npm 2) is because babel-runtime is also a top level dependency in the top package.json.
 
-*LESSON*: be careful about removing babel-runtime in general (and make sure the compiled output isn't using it). Remember that with a weird babel transform, dependencies may only be used *after* compiling (specific to transform-runtime).
+**LESSON**: be careful about removing babel-runtime in general (and make sure the compiled output isn't using it). Remember that with a weird babel transform, dependencies may only be used *after* compiling (specific to transform-runtime).
 
 RESULT: this won't be a problem with Babel 7 since we are removing babel-runtime/transform-runtime from the Babel build process given we are dropping Node 0.10/0.12.
