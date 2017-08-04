@@ -1,3 +1,9 @@
+[v7.0.0-alpha.15](https://github.com/babel/babel/releases/tag/v7.0.0-alpha.15)
+
+Didn't update our own app for a while. When updating found a regression from https://github.com/babel/babel/pull/5891 and fixed in https://github.com/babel/babel/pull/6052
+
+**LESSON(s)**: Setup infra to run smoke/integration tests to catch bugs earlier (against a large codebase, other projects, and Babel itself). Also smaller issue: if iterating over an array expression, remember to have a test case for arrays with holes (`[a ,, b]`)
+
 [v6.18.1](https://github.com/babel/babel/releases/tag/v6.18.1)
 
 > https://github.com/babel/babel/commit/1a974e58d0a79c93c10f468b4b30a30a44aa7332
