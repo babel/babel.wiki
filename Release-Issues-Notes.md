@@ -1,3 +1,9 @@
+[v6.18.1](https://github.com/babel/babel/releases/tag/v6.18.1)
+
+> https://github.com/babel/babel/commit/1a974e58d0a79c93c10f468b4b30a30a44aa7332
+
+Publish happened without compiling (must of tried to rerun/skip steps in the build process). Can prevent this by adding a script to check the presence of `lib/` before publishing?
+
 [v6.16.2](https://github.com/babel/babel/releases/tag/v6.16.2)
  - [#4603](https://github.com/babel/babel/pull/4603) Make `babel-helper-remap-async-to-generator` backwards compatible with babel 6.15 and lower
 
