@@ -10,6 +10,6 @@ LESSON: Don't change public export signature (or make it backwards compatible) s
 
 I was removing a bunch of unused packages. I accidentally remove babel-runtime at the time since I forgot it's not specifically required (of course we use "transform-runtime" in our own babel config so it would compile to use babel-runtime and it would end up as the module not being able to be found since it wasn't in the dependencies. The reason it wasn't caught (even on npm 2) is because babel-runtime is also a top level dependency in the top package.json.
 
-LESSON: be careful about removing babel-runtime in general (and make sure the compiled output isn't using it).
+LESSON: be careful about removing babel-runtime in general (and make sure the compiled output isn't using it). Remember that with a weird babel transform, dependencies may only be used *after* compiling (specific to transform-runtime).
 
 RESULT: this won't be a problem with Babel 7 since we are removing babel-runtime/transform-runtime from the Babel build process given we are dropping Node 0.10/0.12.
