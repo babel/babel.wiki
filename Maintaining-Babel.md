@@ -57,13 +57,12 @@ As a mono-repo, we use [lerna](https://github.com/lerna/lerna).
 
 At it's most basic level it does 2 things: link internal packages together and + help publish packages.
 
-> Update babylon, babel, preset-env in that order if they aren't in the monorepo yet
-
-`./node_modules/.bin/lerna-changelog` to make the changelog
-Paste that into releases later
-Should check that we are able to publish all new packages
-Also make sure you have permission to publish on the npm team
-`make publish` will build, run tests, and then prompt for versioning with Lerna
+- Update babylon, babel, preset-env in that order if they aren't in the monorepo yet
+- `./node_modules/.bin/lerna-changelog` to make the changelog
+- Paste that into releases later
+- Should check that we are able to publish all new packages
+- Also make sure you have permission to publish on the npm team
+- `make publish` will build, run tests, and then prompt for versioning with Lerna
 
 ## Changelog
   
