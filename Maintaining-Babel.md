@@ -13,7 +13,7 @@
 - Use `beginner friendly` and `help wanted` labels for contributors!
 - `area:` labels signify the kind of concept a issue is related to
 - `pkg:` is used for specific packages
-- `tag:` is used to categorize the PR for the [changelog](#changelog)
+- `PR:` is used to categorize the PR for the [changelog](#changelog)
 - Some labels are related to babel-bot:
   - `Needs Info` causes the bot to post a comment
   - `Has PR` when the bot detects a PR that references an issue
