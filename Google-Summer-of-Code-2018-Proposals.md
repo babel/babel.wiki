@@ -1,0 +1,1 @@
+Right now it's mostly the same as last year: https://github.com/babel/babel/wiki/Google-Summer-of-Code-2017-Proposals
