@@ -5,6 +5,8 @@
 ## Documentation
 
 > TODO: Thinking/Attitude about it, etc
+
+Lean toward code examples when possible with a short explanation
   
 ## Issues
 
