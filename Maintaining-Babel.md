@@ -46,6 +46,8 @@ If it's just a docs change you can ping someone for a look or just merge it.
 For a smaller scope bug fix you can just get 1 core team member to approve.
 If its a fundamental change, or changing something like babel-traverse which may affect many plugins (and maybe community plugins) we'll need to see more approvals.
 
+If a PR has a release milestone, please wait to merge it until we decide to make that release. Instead, you should add the `PR: Ready to be Merged` label.
+
 > For a documentation change (like a `.md` file), you can also add `[skip ci]` in the commit message before merging to prevent Travis from running for that PR. (Until we figure out how to do the automatic skip)
 
 #### Merging strategy
