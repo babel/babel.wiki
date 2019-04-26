@@ -69,10 +69,15 @@ At it's most basic level it does 2 things: link internal packages together and +
 - Run `make new-version` to update the version.
 - `make publish` will build, run tests, and publish to npm
 - `git push` to `master`, and @babel-bot will generate the changelog
+- Check if there are any new contributors: if so, thank them in the release notes!
+- Tweet about the new release writing a short changelog, and retweet it with the @babeljs account
+  - The tweet should contain a link to the GitHub release or to the release blog post (we usually write it for minor versions)
+  - Example: https://twitter.com/NicoloRibaudo/status/1108112481816363010
 
 ## Changelog
 
 At it's core we label each PR with a label in [our config](https://github.com/babel/babel/blob/02473a72c160545ed225482515b569d26fc41ea5/lerna.json#L4-L15) and the changelog uses those to categorize.
+It's automatically generated when publishing a new release.
 
 ## Meta
 
