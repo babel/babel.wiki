@@ -62,7 +62,7 @@ As a mono-repo, we use [lerna](https://github.com/lerna/lerna).
 At it's most basic level it does 2 things: link internal packages together and + help publish packages.
 
 - Should check that we are able to publish all new packages (they need to have `publishConfig.access: "public"` in `package.json`)
-- Also make sure you have permission to publish on the npm team
+- Also make sure you have permission to publish on the npm team and that you are logged in (run `npm whoami`)
 - Run `make new-version` to update the version.
 - `make publish` will build, run tests, and publish to npm
 - `git push` to `master`, and @babel-bot will generate the changelog
