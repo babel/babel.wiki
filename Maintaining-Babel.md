@@ -63,6 +63,9 @@ At it's most basic level it does 2 things: link internal packages together and +
 
 - Should check that we are able to publish all new packages (they need to have `publishConfig.access: "public"` in `package.json`)
 - Also make sure you have permission to publish on the npm team and that you are logged in (run `npm whoami`)
+- Make sure that you can publish to npm:
+  - You need to have publish access to the npm team: you should check if you are listed as a "collaborator" at https://www.npmjs.com/package/@babel/core
+  - You need to be logged in to the npm command line: run `npm whoami` and, if needed, `npm login`
 - Run `make new-version` to update the version.
 - `make publish` will build, run tests, and publish to npm
 - `git push` to `master`, and @babel-bot will generate the changelog
