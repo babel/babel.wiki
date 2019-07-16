@@ -68,6 +68,7 @@ At it's most basic level it does 2 things: link internal packages together and +
   - You need to be logged in to the npm command line: run `npm whoami` and, if needed, `npm login`
 - Check with `git remote` that origin points to your fork of the upstream branch
 - Run `make new-version` to update the version.
+  - Verify that the created commit is what is expected, if not may need to revert the commit and the tags as well.
 - `make publish` will build, run tests, and publish to npm
 - `git push` to `master`, and @babel-bot will generate the changelog
 - Check if there are any new contributors: if so, thank them in the release notes!
