@@ -66,6 +66,7 @@ At it's most basic level it does 2 things: link internal packages together and +
 - Make sure that you can publish to npm:
   - You need to have publish access to the npm team: you should check if you are listed as a "collaborator" at https://www.npmjs.com/package/@babel/core
   - You need to be logged in to the npm command line: run `npm whoami` and, if needed, `npm login`
+- Check with `git remote` that origin points to your fork of the upstream branch
 - Run `make new-version` to update the version.
 - `make publish` will build, run tests, and publish to npm
 - `git push` to `master`, and @babel-bot will generate the changelog
