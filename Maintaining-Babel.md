@@ -89,12 +89,6 @@ We're always interested in automation, so look out for ways where a bot could do
 - Example: using [mention-bot](https://github.com/facebook/mention-bot) to get reviewers.
 - Contribute ideas to https://github.com/babel/babel-bot
 
-### Probot: Stale
-
-> https://github.com/probot/stale#probot-stale
-
-We are going to start using this integration to help manage issues/PRs; can read from the `.github/stale.yml` file to see the config. After x days it will add a stale label, and if no further activity occurs it will close it (unless there is a specific label to prevent that). If something is important then mark it with the `pinned` label. And later, users can search for `stale` to find older issues that were closed due inactivity.
-
 ### Analytics
 
 Downloads/stars don't matter, but the health of the project does.
